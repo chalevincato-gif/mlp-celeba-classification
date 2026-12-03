@@ -18,3 +18,5 @@ submission/
 
 # Model checkpoints
 results/models/
+
+tmp/
