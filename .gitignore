@@ -1,0 +1,20 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dataset - do not upload
+celeba/
+assignment/
+
+# Temporary and local files
+.vscode/
+.DS_Store
+_extract/
+
+# Submission packages
+submission/
+
+# Model checkpoints
+results/models/

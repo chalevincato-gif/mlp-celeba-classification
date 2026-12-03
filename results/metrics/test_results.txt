@@ -1,0 +1,13 @@
+test_partition_and_preprocessing_no_leakage (test_mlp.DataTests.test_partition_and_preprocessing_no_leakage) ... ok
+test_finite_difference_weight_and_input_gradients (test_mlp.LayerTests.test_finite_difference_weight_and_input_gradients) ... ok
+test_shapes_bias_and_activations (test_mlp.LayerTests.test_shapes_bias_and_activations) ... ok
+test_end_to_end_mean_loss_gradient (test_mlp.ModelTests.test_end_to_end_mean_loss_gradient) ... ok
+test_mean_gradient_normalization (test_mlp.ModelTests.test_mean_gradient_normalization) ... ok
+test_reproducibility_and_arbitrary_final_batch (test_mlp.ModelTests.test_reproducibility_and_arbitrary_final_batch) ... ok
+test_softmax_stability_and_loss (test_mlp.ModelTests.test_softmax_stability_and_loss) ... ok
+test_synthetic_learning (test_mlp.ModelTests.test_synthetic_learning) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.190s
+
+OK

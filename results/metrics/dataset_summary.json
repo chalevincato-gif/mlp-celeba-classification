@@ -1,0 +1,63 @@
+{
+  "samples": 300,
+  "image_files": 300,
+  "identities": 10,
+  "samples_per_identity": {
+    "1341": 30,
+    "2496": 30,
+    "3029": 30,
+    "3047": 30,
+    "3376": 30,
+    "4987": 30,
+    "6364": 30,
+    "7541": 30,
+    "8386": 30,
+    "8657": 30
+  },
+  "attributes": 40,
+  "train_samples": 250,
+  "test_samples": 50,
+  "train_class_counts": [
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25
+  ],
+  "test_class_counts": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "duplicate_filenames": 0,
+  "duplicate_metadata_rows": 17,
+  "duplicate_attribute_rows": 18,
+  "identical_image_files_beyond_first": 0,
+  "constant_training_attributes": [
+    "Gray_Hair"
+  ],
+  "landmarks_present": false,
+  "constant_attribute_indices": [
+    17
+  ],
+  "missing_values": 0,
+  "partition_overlap": [],
+  "metadata_images_missing": [],
+  "unexpected_image_files": [],
+  "attribute_values": [
+    -1,
+    1
+  ]
+}

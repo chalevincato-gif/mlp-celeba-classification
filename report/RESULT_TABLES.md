@@ -1,0 +1,33 @@
+# 实验结果表
+
+| experiment_id | activation | pca_components | total_hidden_layers | learning_rate | batch_size | epochs | initialization | mean | std |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| E0_initialization | sigmoid | — | 2 | 0.01 | 50 | 4000 | xavier | 0.8667 | 0.01155 |
+| E0_initialization | sigmoid | — | 2 | 0.01 | 50 | 4000 | zeros | 0.1 | 0 |
+| E1_activation | relu | — | 2 | 0.01 | 32 | 600 | xavier | 0.8467 | 0.0611 |
+| E1_activation | sigmoid | — | 2 | 0.01 | 32 | 600 | xavier | 0.8067 | 0.02309 |
+| E1_activation | tanh | — | 2 | 0.01 | 32 | 600 | xavier | 0.8867 | 0.04163 |
+| E2_depth | tanh | — | 1 | 0.01 | 32 | 600 | xavier | 0.8933 | 0.03055 |
+| E2_depth | tanh | — | 2 | 0.01 | 32 | 600 | xavier | 0.8867 | 0.04163 |
+| E2_depth | tanh | — | 3 | 0.01 | 32 | 600 | xavier | 0.8667 | 0.05033 |
+| E2_depth | tanh | — | 4 | 0.01 | 32 | 600 | xavier | 0.8133 | 0.04163 |
+| E3_features | tanh | 5 | 2 | 0.01 | 32 | 600 | xavier | 0.7333 | 0.01155 |
+| E3_features | tanh | 10 | 2 | 0.01 | 32 | 600 | xavier | 0.7267 | 0.01155 |
+| E3_features | tanh | 20 | 2 | 0.01 | 32 | 600 | xavier | 0.78 | 0.02 |
+| E3_features | tanh | 30 | 2 | 0.01 | 32 | 600 | xavier | 0.8133 | 0.01155 |
+| E3_features | tanh | — | 2 | 0.01 | 32 | 600 | xavier | 0.8867 | 0.04163 |
+| E4_learning_rate | tanh | — | 2 | 0.001 | 32 | 600 | xavier | 0.8667 | 0.03055 |
+| E4_learning_rate | tanh | — | 2 | 0.005 | 32 | 600 | xavier | 0.88 | 0.04 |
+| E4_learning_rate | tanh | — | 2 | 0.01 | 32 | 600 | xavier | 0.8867 | 0.04163 |
+| E4_learning_rate | tanh | — | 2 | 0.05 | 32 | 600 | xavier | 0.8467 | 0.01155 |
+| E4_learning_rate | tanh | — | 2 | 0.1 | 32 | 600 | xavier | 0.8533 | 0.01155 |
+| E5_batch_size | tanh | — | 2 | 0.01 | 8 | 600 | xavier | 0.8533 | 0.02309 |
+| E5_batch_size | tanh | — | 2 | 0.01 | 16 | 600 | xavier | 0.86 | 0.03464 |
+| E5_batch_size | tanh | — | 2 | 0.01 | 32 | 600 | xavier | 0.8867 | 0.04163 |
+| E5_batch_size | tanh | — | 2 | 0.01 | 50 | 600 | xavier | 0.8667 | 0.04163 |
+| E5_batch_size | tanh | — | 2 | 0.01 | 200 | 600 | xavier | 0.8733 | 0.03055 |
+| E6_epoch_trajectory | tanh | — | 2 | 0.01 | 32 | 1000 | xavier | 0.8667 | 0.03055 |
+| E6_epochs | tanh | — | 2 | 0.01 | 32 | 100 | xavier | 0.8667 | 0.03055 |
+| E6_epochs | tanh | — | 2 | 0.01 | 32 | 300 | xavier | 0.86 | 0.03464 |
+| E6_epochs | tanh | — | 2 | 0.01 | 32 | 600 | xavier | 0.8867 | 0.04163 |
+| E6_epochs | tanh | — | 2 | 0.01 | 32 | 1000 | xavier | 0.8667 | 0.03055 |

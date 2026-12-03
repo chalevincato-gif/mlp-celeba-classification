@@ -1,0 +1,10 @@
+Reference benchmark, measured before the full suite
+Seed 42, tanh, 40 attributes, two hidden layers of width 64,
+learning rate 0.01, batch size 32, 100 epochs, no PCA
+Training time (seconds): 0.2921853000007104
+Training accuracy: 0.95
+Validation accuracy: 0.90
+Mean training loss: 0.342543227863404
+
+The initial full run was interrupted after identifying BLAS thread
+overhead at width 256. The full runner constrains BLAS to one thread.
